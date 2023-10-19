@@ -26,3 +26,11 @@ O Cliente deve utilizar aparelhos como celulares e computadores para acessar a a
 
 ## 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação
+**Modo de operação baseado em web:** o sistema é acessado por meio de um navegador web em um dispositivo conectado à internet, onde o usuario pode acessar o site e efetuar cadastros de sorteios, criação de qr code, realização de sorteio e se cadastrar para um sorteio.
+
+### 1.5.2 Requisitos de adaptação ao ambiente
+O usuário deve conter um dispositivo que possua internet, deve conter o conhecimento minimo de informatica para conseguir se adaptar ao layout do sistema. Deve cadastrar os sorteios com número de participantes, número de vencedores, data do sorteio.
+
+## 1.6 Funções do produto
+No sistema geral:
+*  
