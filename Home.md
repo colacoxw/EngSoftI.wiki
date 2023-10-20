@@ -32,5 +32,69 @@ O Cliente deve utilizar aparelhos como celulares e computadores para acessar a a
 O usuário deve conter um dispositivo que possua internet, deve conter o conhecimento minimo de informatica para conseguir se adaptar ao layout do sistema. Deve cadastrar os sorteios com número de participantes, número de vencedores, data do sorteio.
 
 ## 1.6 Funções do produto
-No sistema geral:
-*  
+**R.1 - Realizar sorteios**
+
+**R.2 - Adquirir novos clientes e/ou colaboradores**
+
+**R.3 - Administrar os itens do sorteio**
+
+**R.4 - Administrar e validar os ganhadores dos sorteios**
+
+## 1.7 Características dos usuários
+**Clientes**
+* Os clientes de um aplicativo de sorteio são indivíduos que buscam a emoção e a possibilidade de ganhar prêmios através da participação em sorteios. Eles são caracterizados por sua curiosidade, esperança e entusiasmo. Esses usuários podem variar desde aqueles que participam ativamente e regularmente, até aqueles que participam ocasionalmente ou estão apenas começando a explorar o aplicativo. Independentemente da frequência de uso, todos compartilham o interesse comum em ganhar prêmios e a satisfação que vem com a participação em sorteios. Eles valorizam a facilidade de uso, a variedade de prêmios disponíveis e a transparência e justiça do processo de sorteio.
+
+**Administradores**
+* Os administradores de um aplicativo de sorteio, sejam eles indivíduos ou equipes, assumem a responsabilidade primordial pela gestão e operação do referido aplicativo. Eles se distinguem por sua meticulosidade, integridade e dedicação à transparência e justiça. Os administradores são responsáveis pela organização do sorteio, seleção de prêmios, comunicação com os usuários, manutenção de sorteios e a ánalise dos dados
+
+## 1.8 Restrições
+**Em construção**
+
+## 1.9 Hipóteses de trabalho
+**Em construção**
+
+# 2 Requisitos específicos
+
+## 2.1 Interfaces externas
+
+### 2.1.1 Visão geral
+O sistema de gestão de sorteios é um sistema web voltado para a gestão e realização de sorteios, onde o mesmo pode ser utilizado em eventos públicos, fechados e internos em sua empresa.
+	O sistema deve iniciar a partir da leitura de um QR Code ou a abertura do link, onde o usuário é direcionado para uma tela de cadastro, onde pode inserir o seu nome, email, telefone, estado e cidade.
+	Na próxima tela, ele pode selecionar se já faz parte do grupo de clientes da empresa. Prosseguindo para a próxima tela, ele seleciona qual é o intuito que ele possui com a instituição que está promovendo o sorteio, sendo a aquisição do produto, conhecer a empresa ou trabalhar com a empresa.
+	Esta é a tela que o usuário que está concorrendo ao sorteio poderá verificar, já para a empresa que está promovendo, seus funcionários poderão ter acesso ao portal de administração de sorteios.
+	Neste portal, o usuário “master” poderá cadastrar outros usuários para utilizarem o sistema, poderá verificar as pessoas que se inscreveram para os sorteios da empresa, também existindo a possibilidade de alterar os dados destas pessoas, e o principal módulo seria o de cadastro de sorteios, podendo cadastrar a data do sorteio, a data limite de inscrição para o sorteio, os itens do sorteio e a quantidade de pessoas que podem ganhar esse sorteio.
+	Neste sistema de sorteios, ele deverá encerrar automaticamente ao chegar na data e hora do sorteio ou, caso o usuário do portal queira, pode finalizar no momento que ele achar conveniente, não conseguindo mais abrir o mesmo sorteio nem alterar os ganhadores.
+	Caso você seja um ganhador, ele deve enviar automaticamente um email e/ou um sms para seu número informando qual sorteio você ganhou, qual foi os números sorteados e qual é o seu prêmio.
+
+### 2.1.2
+**Em construção**
+
+## 2.2 Requesitos funcionais
+### 2.2.1 Diagramas de casos de uso
+Em Construção
+
+### 2.2.2 Fluxos dos casos de uso
+
+**Acessar o site de cadastro**
+* O cliente acessa o site para se cadastrar no sorteio.
+
+**Enviar seus dados para a empresa**
+* O cliente envia seus dados pessoais para a empresa através do site.
+
+**Armazenar os dados de cadastro**
+*A empresa recebe e armazena os dados enviados pelo cliente em seu sistema.
+
+**Cadastrar cliente no sistema**
+* A empresa registra o cliente no sistema para participação no sorteio.
+
+**Validar dados**
+* A empresa valida os dados enviados pelo cliente para garantir que estão corretos e completos.
+
+**Cadastrar quantidade de vencedores**
+* A empresa registra a quantidade de vencedores que serão selecionados no sorteio.
+
+**Verificar dados dos clientes ganhadores**
+* Após o sorteio, a empresa verifica os dados dos clientes que foram selecionados como vencedores.
+
+**Realizar sorteio**
+*  Finalmente, a empresa realiza o sorteio e anuncia os vencedores.
