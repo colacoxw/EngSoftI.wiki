@@ -1,9 +1,10 @@
 
 # UNIVERSIDADE COMUNITÀRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ ESCOLA POLITÉCNICA
-# SORT.IO
+# ESCOLA POLITÉCNICA
+# Título: "_Sistema para gerenciamento de sorteios - SORT.IO_" 
 
-## Equipe:
-Rafael Rodegheri Colaço
+## Equipe - Desenvolvedor:
+**Rafael Rodegheri Colaço**
 
 ## Chapecó - SC | 2023-2
 
@@ -16,10 +17,18 @@ Rafael Rodegheri Colaço
 **Objetivos**: O principal objetivo do sistema é facilitar a gestão de sorteios. Ele permite o cadastro de novos sorteios com informações como data, prazo para inscrição, itens sorteados e número de ganhadores. O sistema encerra automaticamente o sorteio na data e hora programadas ou quando o administrador decide finalizá-lo. Após o encerramento do sorteio, os vencedores são notificados por email ou SMS com detalhes sobre o prêmio que ganharam.
 
 ## 1.2 Plataforma de Desenvolvimento
-Por se tratar de uma aplicação web, irei utilizar o Visual Studio Code para fins de desenvolver a aplicação e Postgresql para armazenar os dados da aplicação.
+Será utilizado a combinação perfeita para web, Typescript com Node.js.
+
+**Hardware necessário:** Computador equipado com um sistema operacional com interface gráfica(Windows, MacOS, Ubuntu) com 16 a 64 gigas de memória ram, um processador com GHz superior a 2.4GHz.
+
+**Typescript:**
+>  IDE: Visual Studio Code. Frameworks: React, Next, ambos para desenvolvimento web. Gerenciador de pacotes: Yarn. Banco de Dados: Postgresql versão < 14.
+
+**Node.js**
+> IDE: Visual Studio Code. Frameworks: Express.js. Gerenciador de pacotes: Yarn. Banco de dados: Postgresql versão < 14. 
 
 ## 1.3 Plataforma de operação
-O Cliente deve utilizar aparelhos como celulares e computadores para acessar a aplicação web.
+A plataforma de operação 
 
 ## 1.4 Definições de siglas
 
