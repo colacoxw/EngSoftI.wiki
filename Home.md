@@ -1,7 +1,7 @@
 
 # UNIVERSIDADE COMUNITÀRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ ESCOLA POLITÉCNICA
 # ESCOLA POLITÉCNICA
-# Título: "_Sistema para gerenciamento de sorteios - SORT.IO_" 
+# Título: "_Sistema de gerenciamento de sorteios - SORT.IO_" 
 
 ## Equipe - Desenvolvedor:
 **Rafael Rodegheri Colaço**
@@ -28,7 +28,16 @@ Será utilizado a combinação perfeita para web, Typescript com Node.js.
 > IDE: Visual Studio Code. Frameworks: Express.js. Gerenciador de pacotes: Yarn. Banco de dados: Postgresql versão < 14. 
 
 ## 1.3 Plataforma de operação
-A plataforma de operação 
+A plataforma de operação é o ambiente no qual o sistema ou aplicativo será executado. O sistema de gerenciamento de sorteios se beneficiará das seguintes características:
+
+**Operação em computadores:**
+> Hardware: Processador Intel Core 2 Quad ou superior, 4 GB de RAM. Sistema operacional: Windows, MacOS, Ubuntu. Navegador Web: Google Chrome, Mozilla Firefox, Microsoft Edge, Opera.
+
+**Operação em celulares:**
+> Hardware: Processador Snapdragon 668 ou superior, 3 GB de RAM. Sistema operacional: Android, IOS. Navegador Web: Google Chrome, Safari.
+
+**Operação em servidores:**
+> Hardware: Servidor AWS. Sistema operacional: Ubuntu Server. Servidor Web: Nginx. Banco de dados: Postgresql. Linguagens de programação: Typescript, Node.JS. Frameworks: React, Next, Express.js. o Servidor deverá ser capaz de suportar multiplas requisições de usuários.
 
 ## 1.4 Definições de siglas
 
@@ -79,6 +88,7 @@ O sistema de gestão de sorteios é um sistema web voltado para a gestão e real
 **Em construção**
 
 ## 2.2 Requesitos funcionais
+
 ### 2.2.1 Diagramas de casos de uso
 Em Construção
 
