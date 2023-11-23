@@ -1,7 +1,7 @@
 
 # UNIVERSIDADE COMUNITÀRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ ESCOLA POLITÉCNICA
 # ESCOLA POLITÉCNICA
-# Título: "_Sistema de gerenciamento de sorteios - SORT.IO_" 
+# Título: "_Sistema de gerenciamento de aulas de tecnologia - Tec Impulse_" 
 
 ## Equipe - Desenvolvedor:
 **Rafael Rodegheri Colaço**
@@ -10,11 +10,11 @@
 
 # Introdução
 ## 1.1 Resumo do Projeto (Descrição textual)
-**Visão geral**: O sistema de gestão de sorteios é uma plataforma web que facilita a organização e realização de sorteios. Ele pode ser usado em eventos públicos, privados ou internos de uma empresa. O sistema é acessado através da leitura de um QR Code ou de um link, levando o usuário a uma tela de cadastro.
+**Visão geral**: o Tec Impulse é um aplicativo projetado para simplificar e aprimorar o aprendizado de programação e tecnologia.
 
-**Clientes**: Os usuários do sistema são tanto os participantes dos sorteios quanto os funcionários da empresa que promove o sorteio. Os participantes se cadastram fornecendo informações como nome, email, telefone, estado e cidade, e indicam seu relacionamento com a empresa e o objetivo do seu envolvimento com o sorteio. Os funcionários da empresa têm acesso a um portal de administração onde podem gerenciar os sorteios e os participantes.
+**Clientes**: Tec Impulse é um aplicativo voltado para estudantes e entusiastas de tecnologia, especialmente aqueles interessados em aulas de programação e TI. Seu público-alvo são estudantes universitários, autodidatas, profissionais em transição de carreira e qualquer pessoa que busque aprimorar suas habilidades em programação e tecnologia.
 
-**Objetivos**: O principal objetivo do sistema é facilitar a gestão de sorteios. Ele permite o cadastro de novos sorteios com informações como data, prazo para inscrição, itens sorteados e número de ganhadores. O sistema encerra automaticamente o sorteio na data e hora programadas ou quando o administrador decide finalizá-lo. Após o encerramento do sorteio, os vencedores são notificados por email ou SMS com detalhes sobre o prêmio que ganharam.
+**Objetivos**: Seu objetivo principal é oferecer uma plataforma completa onde estudantes e profissionais podem acompanhar seu progresso, acessar recursos educacionais, colaborar em projetos e interagir com uma comunidade engajada. Busca proporcionar uma experiência integrada e facilitadora, tornando o processo de aprendizado e prática mais eficiente e envolvente na área de TI e programação.
 
 ## 1.2 Plataforma de Desenvolvimento
 Será utilizado a combinação perfeita para web, Typescript com Node.js.
@@ -28,7 +28,7 @@ Será utilizado a combinação perfeita para web, Typescript com Node.js.
 > IDE: Visual Studio Code. Frameworks: Express.js. Gerenciador de pacotes: Yarn. Banco de dados: Postgresql versão < 14. 
 
 ## 1.3 Plataforma de operação
-A plataforma de operação é o ambiente no qual o sistema ou aplicativo será executado. O sistema de gerenciamento de sorteios se beneficiará das seguintes características:
+A plataforma de operação é o ambiente no qual o sistema ou aplicativo será executado. O sistema Tec Impulse se beneficiará das seguintes características:
 
 **Operação em computadores:**
 > Hardware: Processador Intel Core 2 Quad ou superior, 4 GB de RAM. Sistema operacional: Windows, MacOS, Ubuntu. Navegador Web: Google Chrome, Mozilla Firefox, Microsoft Edge, Opera.
@@ -44,10 +44,11 @@ A plataforma de operação é o ambiente no qual o sistema ou aplicativo será e
 
 ## 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação
-**Modo de operação baseado em web:** o sistema é acessado por meio de um navegador web em um dispositivo conectado à internet, onde o usuario pode acessar o site e efetuar cadastros de sorteios, criação de qr code, realização de sorteio e se cadastrar para um sorteio.
+**Modo de operação baseado em web:** 
+O Tec Impulse é um aplicativo baseado na web, acessado por meio de um navegador conectado à internet. Os usuários podem criar contas, explorar recursos educacionais, monitorar seu progresso e colaborar em projetos. Eles têm acesso a aulas, workshops e eventos, podendo se inscrever diretamente na plataforma. Com uma interface intuitiva, proporciona uma experiência de aprendizado e interação fluida para aprimorar habilidades em programação e tecnologia.
 
 ### 1.5.2 Requisitos de adaptação ao ambiente
-O usuário deve conter um dispositivo que possua internet, deve conter o conhecimento minimo de informatica para conseguir se adaptar ao layout do sistema. Deve cadastrar os sorteios com número de participantes, número de vencedores, data do sorteio.
+O usuário deve conter um dispositivo que possua internet, deve conter o conhecimento minimo de informatica para conseguir se adaptar ao layout do sistema, o usuário tambem deve 
 
 ## 1.6 Funções do produto
 **R.1 - Realizar sorteios**
