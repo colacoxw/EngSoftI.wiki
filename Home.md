@@ -48,50 +48,223 @@ A plataforma de operação é o ambiente no qual o sistema ou aplicativo será e
 O Tec Impulse é um aplicativo baseado na web, acessado por meio de um navegador conectado à internet. Os usuários podem criar contas, explorar recursos educacionais, monitorar seu progresso e colaborar em projetos. Eles têm acesso a aulas, workshops e eventos, podendo se inscrever diretamente na plataforma. Com uma interface intuitiva, proporciona uma experiência de aprendizado e interação fluida para aprimorar habilidades em programação e tecnologia.
 
 ### 1.5.2 Requisitos de adaptação ao ambiente
-O usuário deve conter um dispositivo que possua internet, deve conter o conhecimento minimo de informatica para conseguir se adaptar ao layout do sistema, o usuário tambem deve 
+Para tirar o máximo proveito do Tec Impulse, os usuários precisam atender a alguns requisitos essenciais. Primeiramente, é necessário ter um dispositivo com acesso à internet, como computador, tablet ou smartphone, para explorar as funcionalidades online e colaborar em projetos.
+
+Além disso, é recomendável possuir um conhecimento básico de informática para uma adaptação suave ao layout intuitivo do Tec Impulse. A criação de uma conta de usuário é essencial para acessar recursos personalizados e participar de comunidades.
+
+Verificar a compatibilidade do dispositivo com as plataformas suportadas e reservar tempo regular para explorar os recursos são passos importantes. Ter um interesse genuíno em programação e tecnologia é fundamental, pois o Tec Impulse é projetado para estudantes e entusiastas dessas áreas.
+
+Por fim, a participação ativa na comunidade é incentivada, proporcionando uma experiência educacional mais rica. Ao atender a esses requisitos, os usuários estarão prontos para aproveitar ao máximo a inovadora plataforma de aprendizado do Tec Impulse. 
 
 ## 1.6 Funções do produto
-**R.1 - Realizar sorteios**
+**R.1 - Acesso Personalizado**
 
-**R.2 - Adquirir novos clientes e/ou colaboradores**
+**R.2 - Aulas Interativas**
 
-**R.3 - Administrar os itens do sorteio**
+**R.3 -Acompanhamento de Progresso**
 
-**R.4 - Administrar e validar os ganhadores dos sorteios**
+**R.4 - Colaboração em Projetos**
+
+**R.5 - Comunicação Engajada**
+
+**R.6 - Eventos e Desafios**
+
+**R.7 - Suporte Técnico**
+
+**R.8 - Certificação e Reconhecimento**
+
+**R.9 - Atualizações Contínuas**
+
+**R.10 - Integração com Redes Sociais**
 
 ## 1.7 Características dos usuários
-**Clientes**
-* Os clientes de um aplicativo de sorteio são indivíduos que buscam a emoção e a possibilidade de ganhar prêmios através da participação em sorteios. Eles são caracterizados por sua curiosidade, esperança e entusiasmo. Esses usuários podem variar desde aqueles que participam ativamente e regularmente, até aqueles que participam ocasionalmente ou estão apenas começando a explorar o aplicativo. Independentemente da frequência de uso, todos compartilham o interesse comum em ganhar prêmios e a satisfação que vem com a participação em sorteios. Eles valorizam a facilidade de uso, a variedade de prêmios disponíveis e a transparência e justiça do processo de sorteio.
+**Professor de Programação e Tecnologia**
+* O professor no Tec Impulse desempenha um papel crucial na orientação e instrução dos alunos, caracterizando-se por sua expertise técnica, habilidade de ensino, facilidade em utilizar a plataforma, engajamento na comunidade e oferecimento de acompanhamento personalizado.
 
-**Administradores**
-* Os administradores de um aplicativo de sorteio, sejam eles indivíduos ou equipes, assumem a responsabilidade primordial pela gestão e operação do referido aplicativo. Eles se distinguem por sua meticulosidade, integridade e dedicação à transparência e justiça. Os administradores são responsáveis pela organização do sorteio, seleção de prêmios, comunicação com os usuários, manutenção de sorteios e a ánalise dos dados
+**Estudante | Aluno**
+* O aluno, foco principal do Tec Impulse, busca aprimorar suas habilidades em programação e tecnologia, caracterizando-se por sua curiosidade e paixão, diversidade de níveis de conhecimento, uso regular da plataforma, colaboração em projetos e motivação para certificações e reconhecimento.
 
 ## 1.8 Restrições
-**Em construção**
+A utilização do Tec Impulse é restrita a usuários com idade igual ou superior a 13 anos, respeitando regulamentações de privacidade. A presença de uma conexão à internet estável é essencial para a plena funcionalidade da plataforma. Requisitos específicos de sistema podem limitar o funcionamento adequado em dispositivos desatualizados. A criação de uma conta de usuário é obrigatória para acessar funcionalidades personalizadas.
+
+Comportamentos inadequados, como assédio, estão proibidos, podendo resultar em restrições de conta. O uso inadequado do conteúdo, como plágio, é sujeito a medidas restritivas. A participação na comunidade Tec Impulse requer conformidade com normas específicas. A segurança da conta é responsabilidade do usuário, com compartilhamento inadequado de credenciais sujeito a restrições.
+
+Feedback deve ser construtivo e respeitoso; o uso indevido pode resultar em restrições. O Tec Impulse destina-se a fins educacionais e pessoais; uso comercial sem autorização está sujeito a restrições e medidas legais. O respeito às restrições é fundamental para assegurar uma experiência positiva e segura para todos os usuários.
 
 ## 1.9 Hipóteses de trabalho
-**Em construção**
+Na operação do Tec Impulse, identificamos fatores que, embora não imponham restrições diretas ao desempenho, exercem influência na eficácia do sistema, demandando ajustes na Engenharia de Requisitos (ER). Isso inclui, por exemplo, a versão do ambiente operacional e da plataforma de desenvolvimento. Modificações nessas variáveis podem necessitar adaptações na plataforma para garantir a compatibilidade e otimização do desempenho. Dessa forma, esses fatores são considerados não restritivos, mas requerem atenção durante a fase de engenharia para assegurar a eficácia contínua do Tec Impulse.
 
 # 2 Requisitos específicos
 
 ## 2.1 Interfaces externas
 
 ### 2.1.1 Visão geral
-O sistema de gestão de sorteios é um sistema web voltado para a gestão e realização de sorteios, onde o mesmo pode ser utilizado em eventos públicos, fechados e internos em sua empresa.
-	O sistema deve iniciar a partir da leitura de um QR Code ou a abertura do link, onde o usuário é direcionado para uma tela de cadastro, onde pode inserir o seu nome, email, telefone, estado e cidade.
-	Na próxima tela, ele pode selecionar se já faz parte do grupo de clientes da empresa. Prosseguindo para a próxima tela, ele seleciona qual é o intuito que ele possui com a instituição que está promovendo o sorteio, sendo a aquisição do produto, conhecer a empresa ou trabalhar com a empresa.
-	Esta é a tela que o usuário que está concorrendo ao sorteio poderá verificar, já para a empresa que está promovendo, seus funcionários poderão ter acesso ao portal de administração de sorteios.
-	Neste portal, o usuário “master” poderá cadastrar outros usuários para utilizarem o sistema, poderá verificar as pessoas que se inscreveram para os sorteios da empresa, também existindo a possibilidade de alterar os dados destas pessoas, e o principal módulo seria o de cadastro de sorteios, podendo cadastrar a data do sorteio, a data limite de inscrição para o sorteio, os itens do sorteio e a quantidade de pessoas que podem ganhar esse sorteio.
-	Neste sistema de sorteios, ele deverá encerrar automaticamente ao chegar na data e hora do sorteio ou, caso o usuário do portal queira, pode finalizar no momento que ele achar conveniente, não conseguindo mais abrir o mesmo sorteio nem alterar os ganhadores.
-	Caso você seja um ganhador, ele deve enviar automaticamente um email e/ou um sms para seu número informando qual sorteio você ganhou, qual foi os números sorteados e qual é o seu prêmio.
+O Tec Impulse é uma plataforma inovadora dedicada à simplificação e aprimoramento do aprendizado em programação e tecnologia. Desenvolvido para atender estudantes e entusiastas dessas áreas, o aplicativo oferece uma visão abrangente e integrada para potencializar o progresso e a experiência do usuário.
 
-### 2.1.2
-**Em construção**
+Ao ingressar no Tec Impulse, os usuários têm acesso a aulas interativas de programação e TI, proporcionando um ambiente envolvente para aprimorar suas habilidades. A plataforma é projetada para atender a uma diversidade de usuários, desde estudantes universitários até profissionais em transição de carreira, promovendo a aprendizagem em diferentes níveis de conhecimento.
+
+O Tec Impulse se destaca pela facilidade de acesso, permitindo que os usuários iniciem sua jornada a partir de diferentes dispositivos conectados à internet. Sua estrutura intuitiva facilita a navegação e o acompanhamento do progresso individual, garantindo uma experiência personalizada.
+
+A colaboração em projetos é incentivada, promovendo a interação entre usuários e estimulando a troca de conhecimento. Além disso, o Tec Impulse promove eventos, desafios e competições para motivar os usuários, reconhecendo e premiando o destaque na comunidade.
+
+Para os professores, o Tec Impulse oferece ferramentas avançadas para orientar os alunos, monitorar o progresso e contribuir ativamente para o ambiente educacional. A comunidade engajada e os recursos educacionais variados proporcionam um cenário dinâmico para o aprendizado e aprimoramento constante.
+
+A plataforma não apenas visa o aprendizado teórico, mas também a prática efetiva. Os usuários podem colaborar em projetos reais, ganhando certificações e reconhecimento na comunidade. Atualizações regulares garantem que o conteúdo permaneça relevante, mantendo o Tec Impulse na vanguarda das tecnologias emergentes.
+
+O Tec Impulse é mais do que uma plataforma educacional; é um ecossistema que inspira, capacita e conecta uma comunidade apaixonada por programação e tecnologia. Sua abordagem integrada e inovadora busca transformar o processo de aprendizado e prática, tornando-o eficiente, envolvente e acessível para todos os usuários.
+
+### 2.1.2 Requisitos para interfaces gráficas de usuário
+
+1. **Design Responsivo:**
+   - A interface deve ser responsiva para proporcionar uma experiência consistente em diferentes dispositivos, como desktops, tablets e smartphones.
+
+2. **Navegação Intuitiva:**
+   - A navegação na plataforma deve ser intuitiva, facilitando a localização de recursos e a compreensão do fluxo de interação.
+
+3. **Layout Limpo e Organizado:**
+   - O layout da interface deve ser limpo e organizado, evitando poluição visual e permitindo uma fácil assimilação das informações apresentadas.
+
+4. **Consistência Visual:**
+   - Manter uma consistência visual em termos de cores, ícones e tipografia para criar uma identidade visual coesa e reconhecível.
+
+5. **Feedback Visual:**
+   - Implementar feedback visual para indicar ações do usuário, como confirmações de envio, erros ou carregamento de informações.
+
+6. **Acessibilidade:**
+   - Garantir que a interface seja acessível, considerando padrões de acessibilidade para usuários com deficiências visuais ou auditivas.
+
+7. **Personalização de Perfil:**
+   - Permitir que os usuários personalizem suas interfaces, como alteração de temas ou preferências de exibição, para uma experiência mais individualizada.
+
+8. **Clareza nas Instruções:**
+   - Incluir instruções claras e informativas para orientar os usuários em todas as etapas, promovendo uma utilização sem entraves.
+
+9. **Ícones Intuitivos:**
+   - Utilizar ícones intuitivos que comuniquem de forma eficaz as funcionalidades disponíveis, facilitando o reconhecimento rápido.
+
+10. **Testes de Usabilidade:**
+    - Realizar testes de usabilidade frequentes para avaliar a eficácia da interface e identificar possíveis melhorias com base no feedback dos usuários.
 
 ## 2.2 Requesitos funcionais
 
 ### 2.2.1 Diagramas de casos de uso
-Em Construção
+
+![VLNDRjim3BxxAOZS4zJvpr0K3OfiAB2YnT8-02CfZbfRCYIvsBhjOOOTXfw7NNRDYuroR3UosrqCyIC_ag8-oUVMeN55baQfs3fm6enCTWwuD88vgLLa7wJAqM06ER87JCJQVKa5U3Ug91LHXCnf0xsLTGL7vGHyWsLQADq3j81-LOVS6BqLrjAI2o0ZeRIu_xN_gK70hM1AfpgHM1BpE](https://github.com/colacoxw/EngSoftI/assets/114178864/fe4fb2b4-ae56-4d05-a940-45a4a30ba70c)
+
+@startuml
+
+left to right direction
+
+skinparam packageStyle rectangle
+
+actor "Estudante | Aluno" as aluno
+
+actor "Professor de Programação e Tecnologia" as professor
+
+
+rectangle "SISTEMA TEC IMPULSE - Professor e Estudante" {
+
+  usecase "Conduzir aulas interativas" as UC1
+
+  usecase "Monitorar progresso dos alunos" as UC2
+
+  usecase "Facilitar a colaboração em projetos" as UC3
+
+  usecase "Organizar e conduzir eventos e desafios" as UC4
+
+  usecase "Engajar na comunicação com a comunidade" as UC5
+
+  usecase "Oferecer suporte técnico aos alunos" as UC6
+
+  usecase "Emitir certificações e reconhecimentos" as UC7
+
+  usecase "Administrar conteúdo do curso" as UC8
+
+  usecase "Avaliar trabalhos e projetos" as UC9
+
+  usecase "Gerenciar participação em fóruns de discussão" as UC10
+
+  usecase "Atualizar materiais didáticos" as UC11
+
+  usecase "Acessar aulas interativas" as UC12
+
+  usecase "Acompanhar progresso pessoal" as UC13
+
+  usecase "Colaborar em projetos" as UC14
+
+  usecase "Participar de eventos e desafios" as UC15
+
+  usecase "Comunicar-se com a comunidade" as UC16
+
+  usecase "Receber suporte técnico" as UC17
+
+  usecase "Obter certificação e reconhecimento" as UC18
+
+}
+
+actor "Sistema" as sistema
+
+professor --> UC1
+
+professor --> UC2
+
+professor --> UC3
+
+professor --> UC4
+
+professor --> UC5
+
+professor --> UC6
+
+professor --> UC7
+
+professor --> UC8
+
+professor --> UC9
+
+professor --> UC10
+
+professor --> UC11
+
+aluno --> UC12
+
+aluno --> UC13
+
+aluno --> UC14
+
+aluno --> UC15
+
+aluno --> UC16
+
+aluno --> UC17
+
+aluno --> UC18
+
+
+sistema --> UC8
+
+sistema --> UC9
+
+sistema --> UC10
+
+sistema --> UC11
+
+UC1 ..> UC5 : <<include>>
+
+UC3 ..> UC6 : <<extend>>
+
+UC2 ..> UC9 : <<include>>
+
+UC4 ..> UC7 : <<extend>>
+
+UC12 <.. UC15 : <<extend>>
+
+UC14 ..> UC17 : <<extend>>
+
+UC14 ..> UC16 : <<include>>
+
+@enduml
+
 
 ### 2.2.2 Fluxos dos casos de uso
 
