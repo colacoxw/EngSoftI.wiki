@@ -353,7 +353,6 @@ Caso de Exceção | Resposta do Sistema
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Acessar Aulas Interativas, Item 2.2.2.1:
 
 ![modelagem com diagrama de atividades](https://github.com/colacoxw/EngSoftI/assets/114178864/a69d18fd-f604-4ebd-bc6e-29c0a1abfef3)
-.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Acessar Aulas Interativas, Item 2.2.2.1:
 
 ## 2.3 Requisitos não-funcionais
 
@@ -474,8 +473,76 @@ Um monitoramento contínuo do sistema deve ser implementado para identificar e c
 
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
 
-![modelo conceitual](https://github.com/colacoxw/EngSoftI/assets/114178864/97e6e97d-3ef5-4e4e-9957-628905ef023b)
+![modelo conceitual 2](https://github.com/colacoxw/EngSoftI/assets/114178864/09032e0d-9693-4152-84f6-fae1cd78d2a4)
 
+### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso.
+
+### 2.4.2.1 DSS - Acessar aulas interativas
+![Diagramas de Sequência do Sistema](https://github.com/colacoxw/EngSoftI/assets/114178864/a443e5e0-11b6-43f8-baed-226f8e5d5be0)
+
+### 2.4.3 Contratos (das Operações do DSS)
+
+### 2.4.3.1 Contratos - Acessar aulas interativas
+
+#### Operação: acessarSistema()
+- **Ator**: Aluno
+- **Pré-condições**: Aluno deve ter uma conta válida.
+- **Pós-condições**:
+  - Sistema valida as credenciais do Aluno.
+  - Estado de autenticação do Aluno é atualizado para 'logado'.
+
+#### Operação: obterCursosDisponíveis()
+- **Ator**: Sistema
+- **Pré-condições**: Aluno está autenticado.
+- **Pós-condições**:
+  - Lista de cursos disponíveis é recuperada.
+  - Sem criação, modificação ou exclusão de objetos.
+
+#### Operação: mostrarCursos(listaCursos)
+- **Ator**: Sistema
+- **Pré-condições**: Lista de cursos disponíveis obtida.
+- **Pós-condições**:
+  - Cursos disponíveis são exibidos para o Aluno.
+  - Sem alteração no estado do sistema ou dos objetos.
+
+#### Operação: selecionarCurso(idCurso)
+- **Ator**: Aluno
+- **Pré-condições**: Cursos disponíveis são exibidos.
+- **Pós-condições**:
+  - Curso selecionado pelo Aluno é identificado.
+  - Sem alteração no banco de dados.
+
+#### Operação: obterAulasDoCurso(idCurso)
+- **Ator**: Sistema
+- **Pré-condições**: Curso específico é selecionado.
+- **Pós-condições**:
+  - Aulas do curso são recuperadas do banco de dados.
+  - Sem criação, modificação ou exclusão de objetos.
+
+#### Operação: mostrarAulas(listaAulas)
+- **Ator**: Sistema
+- **Pré-condições**: Lista de aulas obtida.
+- **Pós-condições**:
+  - Aulas do curso são exibidas para o Aluno.
+  - Sem alteração no estado do sistema ou dos objetos.
+
+#### Operação: escolherAula(idAula)
+- **Ator**: Aluno
+- **Pré-condições**: Aulas do curso são exibidas.
+- **Pós-condições**:
+  - Aula selecionada pelo Aluno é identificada.
+  - Sem alteração no banco de dados.
+
+#### Operação: acessarAula(idAula)
+- **Ator**: Sistema
+- **Pré-condições**: Aula específica é selecionada pelo Aluno.
+- **Pós-condições**:
+  - Conteúdo da aula é disponibilizado para o Aluno.
+  - Possível registro de acesso à aula no histórico do Aluno.
+
+### 2.4.4 Classes de Implementação - Diagrama de Classes
+
+![Classes de Implementação](https://github.com/colacoxw/EngSoftI/assets/114178864/eefeb13c-17cb-4c57-81b8-8bff211a6447)
 
 
 
