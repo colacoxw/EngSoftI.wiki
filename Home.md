@@ -149,7 +149,7 @@ O Tec Impulse é mais do que uma plataforma educacional; é um ecossistema que i
 
 ### 2.2.1 Diagramas de casos de uso
 
-![VLNDRjim3BxxAOZS4zJvpr0K3OfiAB2YnT8-02CfZbfRCYIvsBhjOOOTXfw7NNRDYuroR3UosrqCyIC_ag8-oUVMeN55baQfs3fm6enCTWwuD88vgLLa7wJAqM06ER87JCJQVKa5U3Ug91LHXCnf0xsLTGL7vGHyWsLQADq3j81-LOVS6BqLrjAI2o0ZeRIu_xN_gK70hM1AfpgHM1BpE](https://github.com/colacoxw/EngSoftI/assets/114178864/fe4fb2b4-ae56-4d05-a940-45a4a30ba70c)
+![Casos de Uso](https://github.com/colacoxw/EngSoftI/assets/114178864/eca74728-28d6-4366-9585-c8a71deaa02f)
 
 @startuml
 
@@ -162,7 +162,7 @@ actor "Estudante | Aluno" as aluno
 actor "Professor de Programação e Tecnologia" as professor
 
 
-rectangle "SISTEMA TEC IMPULSE - Professor e Estudante" {
+rectangle "TEC IMPULSE" {
 
   usecase "Conduzir aulas interativas" as UC1
 
@@ -268,26 +268,213 @@ UC14 ..> UC16 : <<include>>
 
 ### 2.2.2 Fluxos dos casos de uso
 
-**Acessar o site de cadastro**
-* O cliente acessa o site para se cadastrar no sorteio.
+## Expansão de Casos de Uso: Sistema Tec Impulse
 
-**Enviar seus dados para a empresa**
-* O cliente envia seus dados pessoais para a empresa através do site.
+### Pré-condições Gerais:
+- Todos os usuários devem estar registrados na plataforma Tec Impulse.
+- Acesso estável à internet é necessário.
+- O dispositivo do usuário deve atender aos requisitos mínimos do sistema da plataforma.
 
-**Armazenar os dados de cadastro**
-*A empresa recebe e armazena os dados enviados pelo cliente em seu sistema.
+### Fluxos Principais dos Casos de Uso:
 
-**Cadastrar cliente no sistema**
-* A empresa registra o cliente no sistema para participação no sorteio.
+#### 1. Conduzir aulas interativas (Professores)
+- **Autenticação na plataforma.**
+- **Preparação e fornecimento de aulas interativas.**
+- **Monitoramento do engajamento dos alunos.**
+- **Avaliação e feedback das interações dos alunos.**
 
-**Validar dados**
-* A empresa valida os dados enviados pelo cliente para garantir que estão corretos e completos.
+#### 2. Monitorar progresso dos alunos (Professores)
+- **Acesso ao painel de progresso do aluno.**
+- **Análise de dados de desempenho.**
+- **Fornecimento de feedback personalizado.**
 
-**Cadastrar quantidade de vencedores**
-* A empresa registra a quantidade de vencedores que serão selecionados no sorteio.
+#### 3. Facilitar a colaboração em projetos (Todos os usuários)
+- **Criação e gerenciamento de projetos colaborativos.**
+- **Interação e comunicação entre membros do projeto.**
+- **Submissão e revisão de contribuições para o projeto.**
 
-**Verificar dados dos clientes ganhadores**
-* Após o sorteio, a empresa verifica os dados dos clientes que foram selecionados como vencedores.
+#### 4. Organizar e conduzir eventos e desafios (Professores)
+- **Planejamento e divulgação de eventos.**
+- **Coordenação de desafios e competições.**
+- **Avaliação e premiação dos participantes.**
 
-**Realizar sorteio**
-*  Finalmente, a empresa realiza o sorteio e anuncia os vencedores.
+#### 5. Engajar na comunicação com a comunidade (Todos os usuários)
+- **Participação em fóruns e canais de discussão.**
+- **Moderação e manutenção de um ambiente saudável de comunidade.**
+
+#### 6. Oferecer suporte técnico (Sistema)
+- **Resolução de problemas técnicos relatados pelos usuários.**
+- **Manutenção e atualização contínua da plataforma.**
+
+#### 7. Emitir certificações e reconhecimentos (Professores e Sistema)
+- **Avaliação do desempenho dos alunos.**
+- **Emissão de certificados e insígnias digitais.**
+
+#### 8. Acessar aulas interativas (Alunos)
+- Veja a seção detalhada anteriormente para o caso de uso "Acessar Aulas Interativas".
+
+### Fluxos Alternativos dos Casos de Uso:
+- **Variam para cada caso de uso**, incluindo situações como aulas indisponíveis, eventos cheios, problemas técnicos, etc.
+
+### Diagramas de Estado ou de Atividade:
+- **Diagramas de atividades UML** devem ser criados para esclarecer as interações entre os usuários e o sistema, bem como mapear os estados do sistema em resposta a diferentes ações dos usuários.
+
+### Observações Gerais:
+- A qualidade do ensino e a satisfação do usuário são fundamentais para o sucesso da plataforma.
+- A plataforma deve ser regularmente monitorada e atualizada com as mais recentes tecnologias e práticas de ensino em programação e TI.
+- O feedback dos usuários deve ser incentivado e utilizado para melhorias contínuas do sistema.
+
+
+### 2.2.2.1 Caso de Uso Expandido: Acessar Aulas Interativas
+
+Caso de Uso: Acessar Aulas Interativas
+Atores: Estudante | Aluno
+Propósito: Permitir que o aluno acesse e participe de aulas interativas de programação e tecnologia.
+Descrição: O aluno faz login na plataforma Tec Impulse, navega até a seção de aulas interativas e seleciona uma aula para participar.
+Tipo: Primário, essencial.
+Referência (as funções básicas): R.2 - Aulas Interativas, R.3 - Acompanhamento de Progresso, R.4 - Colaboração em Projetos, R.5 - Comunicação Engajada, R.6 - Eventos e Desafios, R.8 - Certificação e Reconhecimento, R.9 - Atualizações Contínuas, R.10 - Integração com Redes Sociais.
+
+Sequências Típicas de Eventos
+
+Ação do Ator | Resposta do Sistema
+-- | --
+1 - Faz login na plataforma Tec Impulse. | _
+2 - Navega até a seção de aulas interativas. | 3 - Exibe a lista de aulas disponíveis.
+4 - Seleciona uma aula para participar. | 5 - Fornece acesso à aula interativa.
+6 - Interage durante a aula (perguntas, exercícios). | 7 - Registra interações e fornece feedback em tempo real.
+
+Exceções
+Caso de Exceção | Resposta do Sistema
+-- | --
+8 - No passo 2, se não houver aulas disponíveis. | Informa ao aluno e sugere aulas futuras ou gravadas.
+9 - No passo 4, se a aula estiver cheia. | Notifica a indisponibilidade e sugere outras aulas.
+10 - No passo 6, se houver problemas técnicos na interação. | Oferece suporte técnico ou alternativas para participação.
+
+### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Acessar Aulas Interativas, Item 2.2.2.1:
+
+![modelagem com diagrama de atividades](https://github.com/colacoxw/EngSoftI/assets/114178864/a69d18fd-f604-4ebd-bc6e-29c0a1abfef3)
+.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Acessar Aulas Interativas, Item 2.2.2.1:
+
+## 2.3 Requisitos não-funcionais
+
+### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
+
+Para o site de aulas online Tec Impulse, é vital estabelecer requisitos de desempenho que garantam uma experiência de aprendizado suave e eficaz. A velocidade de banda recomendada para os usuários deve ser de no mínimo 5 Mbps para vídeos de qualidade padrão, enquanto vídeos em alta definição devem ter uma banda de pelo menos 25 Mbps. Do lado do servidor, é essencial contar com uma capacidade de banda larga que possa lidar com picos de tráfego e utilizar redes de entrega de conteúdo para otimizar a distribuição de dados.
+
+Quanto ao tempo de resposta das interfaces, espera-se que as páginas da web carreguem em menos de 2 segundos, mantendo a atenção do usuário. Respostas às interações, como cliques e envio de formulários, devem ser quase instantâneas, com um tempo de resposta desejado de menos de 1 segundo. Para transmissões ao vivo, o tempo de buffer inicial deve ser inferior a 2 segundos com uma baixa latência contínua para evitar interrupções.
+
+Na geração de relatórios, como progressos do aluno e emissões de certificados, o sistema deve ser capaz de processar e disponibilizar esses documentos em menos de 10 segundos. O download subsequente desses arquivos deve começar imediatamente, com a velocidade variando conforme a conexão do usuário e o tamanho do arquivo.
+
+Além disso, a infraestrutura do Tec Impulse deve ser projetada para a escalabilidade, permitindo um aumento no número de usuários sem prejuízo ao desempenho. A utilização de balanceadores de carga é crucial para gerenciar a distribuição das requisições entre os servidores disponíveis. A otimização do conteúdo, especialmente imagens e vídeos, deve ser priorizada para carregamento rápido sem comprometer a qualidade.
+
+Um monitoramento contínuo do sistema deve ser implementado para identificar e corrigir proativamente os gargalos de desempenho. Testes de carga e estresse são fundamentais para entender como o sistema se comporta sob condições de uso intensivo. Essas medidas asseguram que o Tec Impulse possa oferecer uma experiência de usuário consistente e confiável, essencial para o sucesso da plataforma de ensino online.
+
+### 2.3.2 Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)
+
+#### Sistema de Gerenciamento de Banco de Dados (SGBD):
+- **PostgreSQL**: Utilização de um SGBD relacional que suporta funcionalidades avançadas e oferece confiabilidade e escalabilidade.
+
+#### Modelo de Persistência:
+- **Migrações de Banco de Dados**: Implementação de um sistema robusto de migrações para facilitar atualizações do esquema do banco de dados.
+- **Backup e Recuperação**: Estratégias regulares de backup e planos de recuperação para proteger a integridade dos dados.
+- **Segurança**: Medidas de segurança, como criptografia e controle de acesso, para proteger os dados.
+- **Desempenho e Otimização**: Monitoramento contínuo e otimização de consultas para manter o desempenho.
+- **Integridade Referencial**: Garantia de consistência de dados através de chaves estrangeiras e outras restrições de integridade.
+
+### Modelo de Banco de Dados
+
+#### Estrutura do Banco de Dados:
+- **Tabelas**:
+  - `Usuarios` (id, nome, email, senha, tipo_usuario, data_criacao)
+  - `Cursos` (id, titulo, descricao, categoria, data_criacao)
+  - `Aulas` (id, id_curso, titulo, descricao, conteudo, data_aula)
+  - `Inscricoes` (id, id_usuario, id_curso, data_inscricao)
+  - `Progresso` (id, id_inscricao, id_aula, status, pontuacao, data_conclusao)
+  - `Eventos` (id, nome, descricao, data_inicio, data_fim)
+  - `ParticipacaoEventos` (id, id_usuario, id_evento, status)
+  - `Projetos` (id, nome, descricao, id_curso, data_inicio, data_fim)
+  - `Contribuicoes` (id, id_projeto, id_usuario, conteudo, data_contribuicao)
+  - `Foruns` (id, id_curso, titulo, descricao)
+  - `PostsForum` (id, id_forum, id_usuario, conteudo, data_postagem)
+  - `Comentarios` (id, id_post, id_usuario, conteudo, data_comentario)
+
+#### Relacionamentos:
+- `Usuarios` relacionam-se com `Inscricoes`, `ParticipacaoEventos`, `Contribuicoes`, `PostsForum`, e `Comentarios`.
+- `Cursos` relacionam-se com `Aulas`, `Inscricoes`, `Foruns` e `Projetos`.
+- `Aulas` relacionam-se com `Progresso` dos alunos.
+- `Eventos` relacionam-se com `ParticipacaoEventos`.
+
+#### Restrições:
+- Campos como `email` devem ser únicos e não nulos.
+- Chaves primárias autoincrementais para todos os IDs.
+- Chaves estrangeiras para manter a integridade referencial.
+
+#### Indexação:
+- Indexação de campos frequentemente buscados para otimizar as consultas.
+
+### 2.3.3 Restrições ao desenho
+
+1. **Proteção de Dados Pessoais**: Conformidade com leis de proteção de dados como o GDPR, LGPD ou CCPA, requerendo consentimento do usuário para coleta, processamento e armazenamento de dados pessoais.
+
+2. **Segurança da Informação**: Adesão a padrões de segurança de informação como ISO/IEC 27001 para proteger dados contra acessos não autorizados.
+
+3. **Legislação Fiscal**: Observância das regulamentações fiscais locais, estaduais e federais para faturação e emissão de notas fiscais, principalmente em sistemas que gerenciam pagamentos.
+
+4. **Acessibilidade**: Cumprimento das diretrizes de acessibilidade da Web (WCAG) para garantir usabilidade por pessoas com diferentes capacidades.
+
+5. **Transações Financeiras**: Conformidade com regulamentações bancárias e financeiras como PCI DSS para processamento seguro de pagamentos e dados de cartões de crédito.
+
+6. **Propriedade Intelectual**: Respeito às leis de direitos autorais para garantir que conteúdos, como cursos e materiais de aprendizagem, não infrinjam direitos de terceiros.
+
+7. **Armazenamento de Dados**: Leis locais que determinam práticas adequadas para o armazenamento de dados, incluindo restrições sobre o armazenamento de dados fora do país de origem.
+
+8. **Relatórios Educacionais**: Conformidade com regulamentos educacionais que podem exigir rastreamento e relatório do progresso dos estudantes, frequência e resultados de aprendizagem.
+
+9. **Publicidade e Marketing**: Adesão às leis de publicidade e comunicação para assegurar que todas as comunicações sejam precisas e não enganosas.
+
+### 2.3.4 Atributos de Qualidade
+
+### Atributos de Qualidade do Sistema Tec Impulse:
+
+1. **Funcionalidade**:
+   - **Adequação**: Funcionalidades que atendem às necessidades específicas de ensino de tecnologia e programação.
+   - **Exatidão**: Resultados corretos e precisos, especialmente em avaliações e feedbacks.
+   - **Interoperabilidade**: Operação em conjunto com outros sistemas e plataformas.
+
+2. **Confiabilidade**:
+   - **Maturidade**: Estabilidade do sistema em operação.
+   - **Disponibilidade**: Sistema acessível e disponível com tempo de inatividade mínimo.
+   - **Tolerância a Falhas**: Manutenção do desempenho em condições adversas.
+
+3. **Usabilidade**:
+   - **Compreensibilidade**: Facilidade de entender a adequação e uso do sistema.
+   - **Aprendizado**: Facilidade para novos usuários aprenderem a usar o sistema.
+   - **Operabilidade**: Facilidade de uso e controle do sistema.
+
+4. **Eficiência**:
+   - **Comportamento Temporal**: Respostas e processamento de dados dentro de um tempo aceitável.
+   - **Utilização de Recursos**: Uso eficaz e eficiente de recursos.
+
+5. **Manutenibilidade**:
+   - **Modificabilidade**: Facilidade de modificar o sistema para correções, melhorias ou adaptações.
+   - **Testabilidade**: Facilidade de testar o sistema.
+   - **Estabilidade**: Prevenção de efeitos inesperados de modificações.
+
+6. **Portabilidade**:
+   - **Adaptabilidade**: Capacidade de adaptação a diferentes ambientes.
+   - **Instalabilidade**: Facilidade de instalação e configuração.
+   - **Conformidade**: Adesão a padrões e regulamentos.
+
+7. **Segurança**:
+   - **Confidencialidade**: Proteção de informações sensíveis.
+   - **Integridade**: Precisão e integridade das informações e processos.
+   - **Autenticidade**: Garantia de autenticidade das entidades envolvidas.
+
+## 2.4 Objetos/Classes
+
+![modelo conceitual](https://github.com/colacoxw/EngSoftI/assets/114178864/97e6e97d-3ef5-4e4e-9957-628905ef023b)
+
+
+
+
+
