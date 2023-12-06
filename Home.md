@@ -472,6 +472,8 @@ Um monitoramento contínuo do sistema deve ser implementado para identificar e c
 
 ## 2.4 Objetos/Classes
 
+### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
+
 ![modelo conceitual](https://github.com/colacoxw/EngSoftI/assets/114178864/97e6e97d-3ef5-4e4e-9957-628905ef023b)
 
 
