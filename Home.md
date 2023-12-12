@@ -545,5 +545,8 @@ Um monitoramento contínuo do sistema deve ser implementado para identificar e c
 ![Classes de Implementação](https://github.com/colacoxw/EngSoftI/assets/114178864/eefeb13c-17cb-4c57-81b8-8bff211a6447)
 
 
+#3.0 Análise de UCP
+
+### 3.1 Cálculo do UAW
 
 
