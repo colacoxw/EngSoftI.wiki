@@ -548,5 +548,27 @@ Um monitoramento contínuo do sistema deve ser implementado para identificar e c
 #3.0 Análise de UCP
 
 ### 3.1 Cálculo do UAW
+![image](https://github.com/colacoxw/EngSoftI/assets/114178864/73f5189c-91f9-4086-879e-f3037e7dcf49)
+
+### 3.2 Cálculo do UUCW
+![image](https://github.com/colacoxw/EngSoftI/assets/114178864/cdd7d17d-0ef5-4418-9ffc-01ce00ab108f)
+
+### 3.3 Fatores técnicos
+![image](https://github.com/colacoxw/EngSoftI/assets/114178864/f97ba26f-73cf-4db9-8e2e-16dbfe243fc8)
+
+### 3.4 Cálculo do TCF
+![image](https://github.com/colacoxw/EngSoftI/assets/114178864/da2debf6-d476-4de8-9289-e96a13a91ef3)
+
+### 3.5 Cálculo do ECF
+![image](https://github.com/colacoxw/EngSoftI/assets/114178864/efc27edf-188a-4cab-91ca-be03d87e4cda)
+
+### 3.6 Cálculo dos UCP
+![image](https://github.com/colacoxw/EngSoftI/assets/114178864/e20e252e-433a-4c20-b3d0-d65fad87c078)
+
+### 3.7 Cálculo do tempo de trabalho estimado
+![image](https://github.com/colacoxw/EngSoftI/assets/114178864/96161977-4d6a-42c3-bce0-75cf8d40cc81)
+
+### 3.8 Estimativa de Custo de Desenvolvimento
+![image](https://github.com/colacoxw/EngSoftI/assets/114178864/e7ebd2a8-3585-4cfd-bcad-160bb43933a4)
 
 
